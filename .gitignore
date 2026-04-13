@@ -1,0 +1,52 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Raw / downloaded data files (large, not tracked in git) ──────────────────
+*.gz
+*.rar
+*.zip
+*.tar
+*.bz2
+*.7z
+*.crdownload
+Unconfirmed*.crdownload
+
+# Specific large source database files
+CTD_chemicals_diseases.csv
+CTD_chem_gene_ixns.csv*
+chembl_36_chemreps.txt*
+9606.protein.links*.txt*
+uniprotkb_*.tsv*
+meddra_all_se.tsv*
+curated_gene_disease_associations.tsv
+UniProt2Reactome_All_Levels.txt
+go.owl
+chebi.owl/
+
+# ── Generated pipeline outputs (reproducible from source data) ────────────────
+output/
+
+# ── Protege application ───────────────────────────────────────────────────────
+Protege-5.6.9/
+
+# ── OS / editor artifacts ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+ 
+toxicokg-report
